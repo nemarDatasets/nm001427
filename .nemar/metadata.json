@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: An accurate and rapidly calibrating speech neuroprosthesis",
-  "description": "Processed intracortical electrophysiology from a BrainGate2 clinical trial participant (T15) with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. It contains 20 ms binned spike-band power for 256 channels across 45 sessions of a speech Copy Task, with per-trial sentence transcriptions. The data are a BIDS-iEEG conversion of the Dryad release accompanying a study of an accurate, rapidly calibrating speech neuroprosthesis.",
-  "methods_description": "Neural activity was recorded from 256 channels of Utah microelectrode arrays during a Copy Task. Upstream preprocessing applied 250 Hz high-pass filtering and extracted z-scored spike-band power and threshold crossings in 20 ms bins (50 Hz). The spike-band power channels were converted to discontinuous BrainVision BIDS-iEEG runs, split into train, val and test acquisitions.",
+  "description": "Processed BIDS-iEEG conversion of intracortical spike-band power recordings from a BrainGate2 clinical trial participant with speech impairment, implanted with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. The dataset covers 45 sessions of Copy Task trials (127 train, validation and test files; about 53.9 hours) with per-trial sentence transcriptions. It supports development and evaluation of speech neuroprosthesis decoders.",
+  "methods_description": "Neural activity was recorded from 256 channels across four Utah arrays in left ventral precentral gyrus during a sentence Copy Task. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 20 ms binned spike-band power, z-scored per trial. The binned signals were concatenated per session and split, then converted to discontinuous BrainVision BIDS-iEEG runs.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,16 +58,18 @@
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "Utah array"
-    },
-    {
       "term": "spike-band power"
     },
     {
-      "term": "precentral gyrus"
+      "term": "Utah array"
     },
     {
       "term": "iEEG"
+    },
+    {
+      "term": "Speech",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
     }
   ],
   "related_identifiers": [
@@ -114,5 +116,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "1813cd66d92ad1cd7a0221a4911a639d7c8924c5ad147239afa9ae93de5135aa"
+  "source_hash": "c0b38995ca795815682623d0a9c2563815b887d9dc539c81f3159ee6b6093933"
 }
