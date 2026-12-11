@@ -1,0 +1,53 @@
+{
+  "Name": "Data for: An accurate and rapidly calibrating speech neuroprosthesis",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Nicholas Card",
+    "Maitreyee Wairagkar",
+    "Carrina Iacobacci",
+    "Xianda Hou",
+    "Tyler Singer-Clark",
+    "Francis Willett",
+    "Erin Kunz",
+    "Chaofei Fan",
+    "Maryam Vahdati Nia",
+    "Darrell Deo",
+    "Aparna Srinivasan",
+    "Eun Young Choi",
+    "Matthew Glasser",
+    "Leigh Hochberg",
+    "Jaimie Henderson",
+    "Kiarash Shahlaie",
+    "Sergey Stavisky",
+    "David Brandman"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.dncjsxm85",
+      "DOI": "10.5061/dryad.dncjsxm85",
+      "Version": "5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.dncjsxm85",
+    "https://doi.org/10.1056/NEJMoa2314132",
+    "https://doi.org/10.1101/2023.12.26.23300110"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "This pilot clinical trial was approved under an investigational device exemption by the US Food and Drug Administration (Investigational Device Exemption #G090003). Permission was also granted by the Institutional Review Boards at Mass General Brigham (#2009P000505) and the University of California, Davis (protocol #1843264)."
+  ]
+}

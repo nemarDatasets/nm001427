@@ -1,0 +1,289 @@
+onset	duration	trial_type	transcription
+0.000000	6.420000	train	Bring it closer.
+6.420000	9.620000	train	My family is closer.
+16.040000	9.600000	train	What do they like?
+25.640000	10.040000	train	How is that good?
+35.680000	8.040000	train	Need help here?
+43.720000	11.500000	train	Yes, you have it right.
+55.220000	17.800000	train	I tell you my family is not hungry.
+73.020000	11.780000	train	Bring my computer here, please.
+84.800000	8.900000	train	They hope that.
+93.700000	8.280000	train	You like it?
+101.980000	16.540000	train	Tell my family they are not hungry.
+118.520000	11.320000	train	Computer is not okay.
+129.840000	6.620000	train	Do it.
+136.460000	11.300000	train	They need my glasses.
+147.760000	8.460000	train	I am closer.
+156.220000	10.600000	train	They need it outside.
+166.820000	8.480000	train	Yes, I do.
+175.300000	14.860000	train	Tell my nurse you are hungry.
+190.160000	10.780000	train	They feel very good.
+200.940000	12.460000	train	My family is going up.
+213.400000	2.760000	train	Goodbye.
+216.160000	7.400000	train	Are they thirsty?
+223.560000	10.860000	train	I hope it is going.
+234.420000	9.700000	train	Please, not like that.
+244.120000	12.700000	train	I hope it is good.
+256.820000	7.740000	train	You have family.
+264.560000	10.000000	train	Are you very thirsty?
+274.560000	9.500000	train	My family is going.
+284.060000	12.120000	train	Do they have my computer?
+296.180000	8.120000	train	Not right.
+304.300000	7.200000	train	Are you it?
+311.500000	13.840000	train	No, I am not very tired.
+325.340000	5.280000	train	Hello.
+330.620000	11.620000	train	I have it right here.
+342.240000	20.460000	train	Please tell my family I need my glasses.
+362.700000	12.240000	train	Is my family going up?
+374.940000	15.480000	train	I hope you do not need nurse.
+390.420000	8.280000	train	Is my nurse hungry?
+398.700000	12.140000	train	They are not coming here.
+410.840000	9.040000	train	What is comfortable?
+419.880000	11.440000	train	How are they coming up?
+431.320000	8.560000	train	Am I going?
+439.880000	7.800000	train	They are going.
+447.680000	5.700000	train	No please.
+453.380000	14.220000	train	How do they do it here?
+467.600000	13.980000	train	You do not clean it up.
+481.580000	12.320000	train	That is not very good.
+493.900000	11.060000	train	You are coming here.
+504.960000	10.500000	train	Is my nurse okay?
+515.460000	8.680000	train	You like music?
+524.140000	8.040000	train	Do I have music?
+532.180000	9.820000	train	My computer is good.
+542.000000	8.800000	train	What you are.
+550.800000	7.600000	train	Where you are.
+558.400000	10.460000	train	Is it not good?
+568.860000	18.040000	train	Please tell my nurse I am going up.
+586.900000	6.440000	train	Do they?
+593.340000	11.000000	train	I bring it right up.
+604.340000	7.380000	train	They are not.
+611.720000	11.840000	train	My family is going here.
+623.560000	7.580000	train	Not that bad.
+631.140000	9.400000	train	I feel very good.
+640.540000	10.440000	train	What is it where?
+650.980000	8.260000	train	They tell you.
+659.240000	16.840000	train	They tell you my nurse is comfortable.
+676.080000	7.600000	train	Clean up please.
+683.680000	10.160000	train	How thirsty am I?
+693.840000	12.040000	train	How tired is my family?
+705.880000	12.260000	train	I hope it is okay.
+718.140000	11.840000	train	Yes, you are coming here.
+729.980000	12.140000	train	They hope I have faith.
+742.120000	10.500000	train	Yes, you have it.
+752.620000	15.460000	train	I hope my nurse is hungry.
+768.080000	12.320000	train	You hope they are closer.
+780.400000	6.440000	train	Closer please.
+786.840000	9.900000	train	I hope that is.
+796.740000	12.380000	train	I am not like that.
+809.120000	10.640000	train	They feel very comfortable.
+819.760000	9.360000	train	Where you like.
+829.120000	14.920000	train	I hope I need my nurse.
+844.040000	13.120000	train	They hope you are going.
+857.160000	9.640000	train	I am you.
+866.800000	8.780000	train	Are you coming?
+875.580000	16.160000	train	Tell my nurse you are not thirsty.
+891.740000	10.000000	train	That it is not.
+901.740000	10.600000	train	I hope you are.
+912.340000	18.460000	train	Please tell my nurse I need my music.
+930.800000	9.680000	train	Nurse is bad.
+940.480000	13.600000	train	That is not very bad.
+954.080000	13.420000	train	No, I am not comfortable.
+967.500000	5.760000	train	That is good.
+973.260000	7.200000	train	Clean up here.
+980.460000	8.760000	train	I am that good.
+989.220000	9.340000	train	Music is not good.
+998.560000	9.420000	train	Do I tell you?
+1007.980000	13.340000	train	My family is right here.
+1021.320000	13.340000	train	Yes, my nurse is going here.
+1034.660000	9.140000	train	Where is my success?
+1043.800000	12.340000	train	Tell my family I am thirsty.
+1056.140000	10.300000	train	They like it outside.
+1066.440000	7.340000	train	Clean up.
+1073.780000	13.580000	train	I have it like that.
+1087.360000	7.780000	train	I feel hope.
+1095.140000	11.760000	train	Yes, I feel very thirsty.
+1106.900000	10.580000	train	I have it up.
+1117.480000	8.220000	train	I need success.
+1125.700000	11.440000	train	I hope they help you.
+1137.140000	13.620000	train	I hope I need my music.
+1150.760000	8.040000	train	What is good?
+1158.800000	9.740000	train	Do not do that.
+1168.540000	12.540000	train	Is my music very bad?
+1181.080000	7.920000	train	Faith is okay.
+1189.000000	7.120000	train	Bad music.
+1196.120000	14.020000	train	I need my nurse right here.
+1210.140000	11.260000	train	My nurse is not hungry.
+1221.400000	9.340000	train	Hope you like it.
+1230.740000	8.520000	train	They need you.
+1239.260000	10.360000	train	Tell my nurse hello.
+1249.620000	11.060000	train	They are not hungry.
+1260.680000	12.400000	train	It is very bad.
+1273.080000	10.360000	train	I am not okay.
+1283.440000	11.700000	train	I hope they have faith.
+1295.140000	10.560000	train	Do you feel that?
+1305.700000	8.420000	train	You are good.
+1314.120000	17.080000	train	Tell my family they are not thirsty.
+1331.200000	11.620000	train	I am not hungry.
+1342.820000	8.520000	train	Is it okay?
+1351.340000	14.520000	train	They tell you I am hungry.
+1365.860000	10.060000	train	Tell my family goodbye.
+1375.920000	7.800000	train	Here that is.
+1383.720000	9.620000	train	I like my faith.
+1393.340000	14.260000	train	Tell my nurse I feel comfortable.
+1407.600000	12.460000	train	I hope you do that.
+1420.060000	5.640000	train	Need it?
+1425.700000	10.900000	train	I hope they have.
+1436.600000	15.820000	train	Tell my nurse I am not thirsty.
+1452.420000	13.480000	train	I do not clean it up.
+1465.900000	7.660000	train	It is up.
+1473.560000	12.020000	train	I hope you are right.
+1485.580000	11.860000	train	Do you have it right?
+1497.440000	6.400000	train	They clean it.
+1503.840000	11.700000	train	They clean my glasses.
+1515.540000	17.340000	train	I tell you I do not feel comfortable.
+1532.880000	7.700000	train	Please do it.
+1540.580000	18.520000	train	Tell my family I do not feel comfortable.
+1559.100000	8.120000	train	They do have.
+1567.220000	16.700000	train	They hope my family is closer.
+1583.920000	15.700000	train	No, they do not clean it up.
+1599.620000	10.000000	train	Faith is not good.
+1609.620000	20.020000	train	Hope you are not hungry.
+1629.640000	10.540000	train	Hope you are comfortable.
+1640.180000	11.540000	train	Is my nurse thirsty?
+1651.720000	10.460000	train	They have no success.
+1662.180000	11.640000	train	I like my computer.
+1673.820000	18.100000	train	I hope I do not need it.
+1691.920000	9.500000	train	They do it.
+1701.420000	10.860000	train	They have no need.
+1712.280000	12.040000	train	I hope you are going.
+1724.320000	5.800000	train	Have it.
+1730.120000	10.980000	train	You are going outside.
+1741.100000	8.400000	train	Do you what?
+1749.500000	9.640000	train	I am like you.
+1759.140000	13.880000	train	My music is not okay.
+1773.020000	8.460000	train	They need success.
+1781.480000	10.800000	train	Where are you, up?
+1792.280000	10.260000	train	Yes, you need it.
+1802.540000	5.960000	train	You what?
+1808.500000	10.020000	train	Do they have it?
+1818.520000	18.260000	train	Tell my family they do not feel hungry.
+1836.780000	8.040000	train	Goodbye please.
+1844.820000	8.300000	train	No music here.
+1853.120000	12.000000	train	I hope they are going.
+1865.120000	13.000000	train	Do you have my music?
+1878.120000	10.500000	train	Yes, it is goodbye.
+1888.620000	10.680000	train	Are my glasses bad?
+1899.300000	12.080000	train	I hope they are thirsty.
+1911.380000	10.520000	train	That is very comfortable.
+1921.900000	14.040000	train	You hope my family is here.
+1935.940000	9.680000	train	How good are you?
+1945.620000	11.920000	train	I do not feel hungry.
+1957.540000	8.440000	train	I like help.
+1965.980000	11.940000	train	My faith is right here.
+1977.920000	12.540000	train	Am I coming up?
+1990.460000	8.160000	train	You do it.
+1998.620000	6.180000	train	Coming up.
+2004.800000	11.320000	train	Computer is no good.
+2016.120000	13.540000	train	Yes, I feel good.
+2029.660000	10.600000	train	Where you need it.
+2040.260000	9.180000	train	I am coming.
+2049.440000	5.660000	train	Clean that up.
+2055.100000	7.580000	train	You feel bad.
+2062.680000	9.280000	train	What do I have?
+2071.960000	7.560000	train	I like music.
+2079.520000	7.700000	train	You feel good.
+2087.220000	7.720000	train	Not very bad.
+2094.940000	15.560000	train	They tell you I am comfortable.
+2110.500000	11.220000	train	No, they are not going.
+2121.720000	7.400000	train	Yes, they have.
+2129.120000	9.460000	train	You clean my computer.
+2138.580000	8.620000	train	Do you like that?
+2147.200000	8.940000	train	You are right here.
+2156.140000	15.140000	train	Tell my family they are not comfortable.
+2171.280000	10.160000	train	Where is that help?
+2181.440000	12.100000	train	My nurse is very good.
+2193.540000	7.180000	train	I need music.
+2200.720000	12.120000	train	What do you tell my nurse?
+2212.840000	8.560000	train	Hope you feel.
+2221.400000	6.020000	train	Goodbye what?
+2227.420000	7.300000	train	What is okay?
+2234.720000	4.960000	train	Do i?
+2239.680000	9.280000	train	Yes, I am tired.
+2248.960000	8.980000	train	It is that bad.
+2257.940000	7.720000	train	You are closer.
+2265.660000	11.460000	train	Are my glasses very good?
+2277.120000	14.860000	train	Tell my family I am not comfortable.
+2291.980000	9.640000	train	Is my family good?
+2301.620000	7.820000	train	Please have faith.
+2309.440000	13.040000	train	My family is not going outside.
+2322.480000	14.220000	train	No, I do not feel very comfortable.
+2336.700000	10.620000	train	You hope it is goodbye.
+2347.320000	9.140000	train	You need it here.
+2356.460000	15.640000	train	I like how comfortable my family is.
+2372.100000	7.400000	train	Very good here.
+2379.500000	16.620000	train	Tell my nurse I do not feel hungry.
+2396.120000	13.240000	train	No, I do not feel comfortable.
+2409.360000	12.760000	train	Tell my family they are thirsty.
+2422.120000	11.140000	train	My nurse is not good.
+2433.260000	8.920000	train	It is that good.
+2442.180000	8.300000	train	I like my nurse.
+2450.480000	10.520000	train	Do you have it coming?
+2461.000000	12.680000	train	My nurse is not very tired.
+2473.680000	8.420000	train	I need my nurse.
+2482.100000	4.880000	train	Please do.
+2486.980000	12.360000	train	I need my computer right here.
+2499.340000	12.660000	train	I like how they tell it.
+2512.000000	14.240000	train	No, my nurse is not coming here.
+2526.240000	8.900000	train	What is that like?
+2535.140000	12.380000	train	They do not like my family.
+2547.520000	9.200000	train	My faith is good.
+2556.720000	8.660000	train	Going good.
+2565.380000	14.700000	train	How they do.
+2580.080000	15.900000	train	They are not clean.
+2595.980000	15.300000	train	I am not good.
+2611.280000	12.680000	train	My success is closer.
+2623.960000	9.780000	train	You do that.
+2633.740000	12.920000	train	How do you do what?
+2646.660000	6.800000	train	Have not.
+2653.460000	12.920000	train	That is not comfortable.
+2666.380000	12.920000	train	You are very tired.
+2679.300000	9.420000	train	Yes, like that.
+2688.720000	14.340000	train	Where is my family going?
+2703.060000	17.280000	train	Tell my family I am comfortable.
+2720.340000	12.500000	train	My music is my hope.
+2732.840000	9.140000	train	Where are they?
+2741.980000	9.300000	train	They do not.
+2751.280000	7.760000	train	You are.
+2759.040000	12.440000	train	They do not have nurse.
+2771.480000	9.500000	train	They do here.
+2780.980000	9.680000	train	You are going.
+2790.660000	13.920000	train	I hope you do okay.
+2804.580000	10.540000	train	It is coming here.
+2815.120000	12.780000	train	Yes, I am going here.
+2827.900000	12.500000	train	They hope you have faith.
+2840.400000	14.380000	train	How bad is it going?
+2854.780000	9.320000	train	You are tired.
+2864.100000	10.580000	train	Hope they feel right.
+2874.680000	8.920000	train	Hope is coming.
+2883.600000	18.840000	train	How do you do it right here?
+2902.440000	6.520000	train	Have faith.
+2908.960000	12.760000	train	I hope you have hope.
+2921.720000	9.480000	train	What is where?
+2931.200000	13.400000	train	How thirsty is my family?
+2944.600000	12.640000	train	Do you have it here?
+2957.240000	12.820000	train	Yes, I am coming here.
+2970.060000	9.180000	train	Very not good.
+2979.240000	20.500000	train	Please tell my family I need my computer.
+2999.740000	11.700000	train	I have no music.
+3011.440000	8.740000	train	I clean up.
+3020.180000	16.060000	train	They hope I have my glasses.
+3036.240000	10.880000	train	You need my faith.
+3047.120000	13.220000	train	I hope they feel good.
+3060.340000	11.260000	train	I am very good.
+3071.600000	9.460000	train	Very good music.
+3081.060000	8.620000	train	I clean it.
+3089.680000	15.300000	train	Yes, my nurse is coming here.
+3104.980000	16.440000	train	What do they tell my family?
+3121.420000	8.780000	train	Bring up.
+3130.200000	11.480000	train	Do you need help?

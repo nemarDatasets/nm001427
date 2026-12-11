@@ -1,0 +1,20 @@
+{
+  "TaskName": "copytask",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "FeatureColumns": "input_features[:, 256:512] (256 Utah-array channels)",
+      "BinSizeMs": 20,
+      "Normalization": "Block/rolling z-scored across preceding 20 trials per upstream README"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 854.82,
+  "RecordingType": "discontinuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
