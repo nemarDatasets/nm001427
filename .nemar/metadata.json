@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data for: An accurate and rapidly calibrating speech neuroprosthesis",
+  "description": "Processed intracortical electrophysiology from a BrainGate2 clinical trial participant (T15) with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. It contains 20 ms binned spike-band power for 256 channels across 45 sessions of a speech Copy Task, with per-trial sentence transcriptions. The data are a BIDS-iEEG conversion of the Dryad release accompanying a study of an accurate, rapidly calibrating speech neuroprosthesis.",
+  "methods_description": "Neural activity was recorded from 256 channels of Utah microelectrode arrays during a Copy Task. Upstream preprocessing applied 250 Hz high-pass filtering and extracted z-scored spike-band power and threshold crossings in 20 ms bins (50 Hz). The spike-band power channels were converted to discontinuous BrainVision BIDS-iEEG runs, split into train, val and test acquisitions.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Nicholas Card": {
       "orcid": "0000-0002-6858-268X",
@@ -42,6 +47,29 @@
     "Sergey Stavisky": {},
     "David Brandman": {}
   },
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "precentral gyrus"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.dncjsxm85",
@@ -69,49 +97,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data for: An accurate and rapidly calibrating speech neuroprosthesis",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "9.26 GB (255 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "Processed BIDS-iEEG conversion of intracortical recordings from a BrainGate2 clinical trial participant (sub-T15) with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. It contains 20 ms binned spike-band power from 127 Copy Task session/split files across 45 sessions (about 53.9 hours), with per-trial sentence transcriptions as events. The data support development and evaluation of a speech neuroprosthesis that decodes attempted speech.",
-  "methods_description": "Spike-band power was recorded from 256 channels of Utah microelectrode arrays in a participant in a pilot clinical trial. Upstream preprocessing applied 250 Hz high-pass filtering and extracted binned spike-band power and threshold crossings at 20 ms (50 Hz), z-scored per trial. The spike-band power channels were converted to discontinuous BrainVision BIDS-iEEG runs, split into train, val and test sets.",
-  "keywords": [
-    {
-      "term": "intracortical electrophysiology"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "speech neuroprosthesis"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "spike-band power"
-    },
-    {
-      "term": "precentral gyrus"
-    },
-    {
-      "term": "iEEG"
-    }
   ],
   "source_hash": "1813cd66d92ad1cd7a0221a4911a639d7c8924c5ad147239afa9ae93de5135aa"
 }
