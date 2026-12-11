@@ -1,2 +1,5 @@
+1.0.1  2026-12-11
+  - Track BrainVision .vhdr and .vmrk header files as regular Git per .gitattributes.
+
 1.0.0 2026-12-11
   - Initial BIDS-iEEG derivative conversion of all 127 Copy Task HDF5 neural splits (53.9205 h) from Dryad doi:10.5061/dryad.dncjsxm85 (v5).
