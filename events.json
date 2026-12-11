@@ -1,0 +1,21 @@
+{
+  "onset": {
+    "Description": "Trial segment start onset in concatenated discontinuous split recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Copy-task trial duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Dataset split for the trial block",
+    "Levels": {
+      "train": "Training split trials with ground-truth cued sentence transcription",
+      "val": "Validation split trials with ground-truth cued sentence transcription",
+      "test": "Held-out evaluation split trials (transcription withheld as n/a)"
+    }
+  },
+  "transcription": {
+    "Description": "Cued English sentence target for train/val trials (n/a for test split)"
+  }
+}
