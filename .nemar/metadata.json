@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: An accurate and rapidly calibrating speech neuroprosthesis",
-  "description": "Processed BIDS-iEEG conversion of intracortical spike-band power recordings from a BrainGate2 clinical trial participant with speech impairment, implanted with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. The dataset covers 45 sessions of Copy Task trials (127 train, validation and test files; about 53.9 hours) with per-trial sentence transcriptions. It supports development and evaluation of speech neuroprosthesis decoders.",
-  "methods_description": "Neural activity was recorded from 256 channels across four Utah arrays in left ventral precentral gyrus during a sentence Copy Task. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 20 ms binned spike-band power, z-scored per trial. The binned signals were concatenated per session and split, then converted to discontinuous BrainVision BIDS-iEEG runs.",
+  "description": "Processed BIDS-iEEG conversion of intracortical spike-band power recordings from a BrainGate2 clinical trial participant (sub-T15) with four 64-channel Utah microelectrode arrays (256 channels) in left ventral precentral gyrus. The dataset contains over 11,000 Copy Task trials across 45 sessions, with per-trial sentence transcriptions, supporting development of speech neuroprostheses that decode attempted speech from neural activity.",
+  "methods_description": "Spike-band power (20 ms bins, 50 Hz) was recorded from 256 channels of Utah arrays in left ventral precentral gyrus during a Copy Task. Upstream preprocessing applied 250 Hz high-pass filtering and extraction of binned spike-band power and threshold crossings, with z-scoring. Data from 127 session/split HDF5 files were converted to discontinuous BrainVision BIDS-iEEG runs.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -52,24 +52,24 @@
       "term": "intracortical recording"
     },
     {
-      "term": "brain-computer interface"
+      "term": "iEEG"
     },
     {
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "spike-band power"
+      "term": "brain-computer interface"
     },
     {
       "term": "Utah array"
     },
     {
-      "term": "iEEG"
+      "term": "spike-band power"
     },
     {
-      "term": "Speech",
+      "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -114,7 +114,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "c0b38995ca795815682623d0a9c2563815b887d9dc539c81f3159ee6b6093933"
+  "source_hash": "9711bf19875f59e374a9d16ac445a9e7f0d75c2f86080d251aa8da34004e4324"
 }
