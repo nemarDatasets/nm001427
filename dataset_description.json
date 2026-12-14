@@ -49,5 +49,6 @@
   "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
   "EthicsApprovals": [
     "This pilot clinical trial was approved under an investigational device exemption by the US Food and Drug Administration (Investigational Device Exemption #G090003). Permission was also granted by the Institutional Review Boards at Mass General Brigham (#2009P000505) and the University of California, Davis (protocol #1843264)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001427"
 }
